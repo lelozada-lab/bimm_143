@@ -1,0 +1,15 @@
+---
+title: "Leslie Lozada"
+author: "TSN: 200321990"
+format: pdf
+editor: visual
+---
+
+# Class 4 my first R script
+
+```{r}
+x<- 1:50
+plot(x)
+plot(x, sin(x), typ="l", col= "blue", lwd=3)
+```
+
